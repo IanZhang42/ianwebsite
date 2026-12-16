@@ -18,3 +18,4 @@ author_profile: true
 - [STA257: Probability and Statistics I (Fall 2026)](/teaching/sta257fall2026)
 - [MAT149: Calculus II with Proofs (Winter 2027)](/teaching/mat149winter2027)
 - [STA457: Time Series Analysis (Winter 2027)](/teaching/sta457winter2027)
+- [STA238: Probability, Statistics and Data Analysis II (Winter 2027)](/teaching/sta238winter2027)

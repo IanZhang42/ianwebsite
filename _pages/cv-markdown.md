@@ -37,35 +37,36 @@ My downloadable CV can be found <a href="{{ cv.basics.pdf | relative_url }}" tar
 
 <sup>†</sup>: Corresponding Author &nbsp;&nbsp; \*: Equal contribution
 
-### Published
+### PUBLISHED
 
 Michael A. Kouritzin, **Ian Zhang**<sup>†</sup>, Jyoti Bhadana, Seoyeon Park. Markov Processes for Enhanced Deepfake Generation and Detection. *AIMS Mathematics*, 2026, 11(4): 11731–11759. [doi: 10.3934/math.2026483](https://doi.org/10.3934/math.2026483)
 
-### Under Review
+### UNDER REVIEW
 
 Aditya Khan, **Ian Zhang** (2026).<br>
 *Parametric Hotspot Analysis with the Getis-Ord Statistic.*
 
 
-### Preprints
+### PREPRINTS
 
 **Ian Zhang**<sup>†</sup>, Thibault Randrianarisoa (2026).<br>
    *The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks.*<br>
    [arXiv: 2610.09132](https://arxiv.org/abs/2610.09132)
 
-### In Progress
+Gabriel Liu<sup>\*</sup>, **Ian Zhang**<sup>\*,†</sup>, . . ., Arnav Nambiar, . . ., Daniel Alessi (2026).<br>
+   *LiBRE: Statistical Learning for Representative Brine Design and Lithium Enrichment Analysis.*<br>
+   [EarthArXiv: 16730](https://eartharxiv.org/repository/view/16730/)
 
-**Ian Zhang**<sup>\*,†</sup>, Hanlong Chen<sup>\*</sup>, . . ., Howard Chertkow, . . ., Malcolm Binns (2026).<br>
-   *Redundancy-Aware Model Assessment for Component and Cluster Selection in Clinical Subtype Discovery.*
+### IN PROGRESS
 
 Hanlong Chen<sup>\*</sup>, **Ian Zhang**<sup>\*</sup>, . . . , Malcolm Binns (2026).<br>
-   *Continuous Cognitive Heterogeneity in Dementia: A Severity Factor and an Age-Related Amnestic Axis Without Reproducible Subtypes.*
+   *Assessment Age and Cognitive Heterogeneity Beyond Severity and Age Subtype Labels in Memory-Clinic Dementia.*
 
 **Ian Zhang**<sup>†</sup>, Finn Tran, Meredith Franklin (2026).<br>
    *Spatial Dependence Regularization for Improved Generalization in Climate Downscaling Models.*
 
-Gabriel Liu<sup>\*</sup>, **Ian Zhang**<sup>\*,†</sup>, . . ., Arbav Nambiar, . . ., Daniel Alessi (2026).<br>
-   *LiBRE: Statistical Learning for Representative Brine Design and Lithium Enrichment Analysis.*
+**Ian Zhang**<sup>\*</sup>, Noah Ripstein<sup>\*</sup> (2026).<br>
+   *Discontinuities in Optimal Variational Approximations under Varying Orders of Rényi Divergence.*
 
 ## Research Experience
 
@@ -92,7 +93,7 @@ Supervisor: Mike Kouritzin
 
 ## Presentations
 
-### Conference Talks
+### CONFERENCE TALKS
 
 **2026 SSC Annual Meeting in Hamilton** — *2026*<br>
 Presented *Likelihood Tempering to Mitigate Prior Dominance in Variational Posteriors for Bayesian Neural Networks* in the New Frontiers in Bayesian Analysis session.
@@ -103,7 +104,10 @@ Presented *Markov Processes for Enhanced Deepfake Generation and Detection* in t
 **Third Joint SIAM/CAIMS Annual Meetings** — *2025*<br>
 Presented *Markov Processes for Enhanced Deepfake Generation and Detection* in the Machine Learning and Stochastic Processes session.
 
-### Posters
+### POSTERS
+
+**DSI Talent Showcase** — *2027*<br>
+Will present *The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks.*
 
 **The Thirteenth Annual Canadian Statistics Student Conference** — *2025*<br>
 Presented *Comparing Exact and Approximate Inference for Spatial Autocorrelation Tests: A Power Analysis.*

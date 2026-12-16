@@ -3,7 +3,7 @@
     "name": "Ian Zhang",
     "label": "PhD Student in Statistics, University of Toronto",
     "avatar": "/images/IMG_0061.jpeg",
-    "lastUpdated": "November 2026",
+    "lastUpdated": "December 2026",
     "pdf": "/CV/ian_CV.pdf",
     "profiles": [
       {
@@ -87,18 +87,19 @@
         "date": "2026",
         "title": "The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks.",
         "venue": "<a href=\"https://arxiv.org/abs/2610.09132\">arXiv: 2610.09132</a>"
+      },
+      {
+        "authors": "Gabriel Liu<sup>*</sup>, <strong>Ian Zhang</strong><sup>*,†</sup>, …, Arnav Nambiar, …, Daniel Alessi",
+        "date": "2026",
+        "title": "LiBRE: Statistical Learning for Representative Brine Design and Lithium Enrichment Analysis.",
+        "venue": "<a href=\"https://eartharxiv.org/repository/view/16730/\">EarthArXiv: 16730</a>"
       }
     ],
     "inProgress": [
       {
-        "authors": "<strong>Ian Zhang</strong><sup>*,†</sup>, Hanlong Chen<sup>*</sup>, …, Howard Chertkow, …, Malcolm Binns",
-        "date": "2026",
-        "title": "Redundancy-Aware Model Assessment for Component and Cluster Selection in Clinical Subtype Discovery."
-      },
-      {
         "authors": "Hanlong Chen<sup>*</sup>, <strong>Ian Zhang</strong><sup>*</sup>, …, Malcolm Binns",
         "date": "2026",
-        "title": "Continuous Cognitive Heterogeneity in Dementia: A Severity Factor and an Age-Related Amnestic Axis Without Reproducible Subtypes."
+        "title": "Assessment Age and Cognitive Heterogeneity Beyond Severity and Age Subtype Labels in Memory-Clinic Dementia."
       },
       {
         "authors": "<strong>Ian Zhang</strong><sup>†</sup>, Finn Tran, Meredith Franklin",
@@ -106,9 +107,9 @@
         "title": "Spatial Dependence Regularization for Improved Generalization in Climate Downscaling Models."
       },
       {
-        "authors": "Gabriel Liu<sup>*</sup>, <strong>Ian Zhang</strong><sup>*,†</sup>, …, Arbav Nambiar, …, Daniel Alessi",
+        "authors": "<strong>Ian Zhang</strong><sup>*</sup>, Noah Ripstein<sup>*</sup>",
         "date": "2026",
-        "title": "LiBRE: Statistical Learning for Representative Brine Design and Lithium Enrichment Analysis."
+        "title": "Discontinuities in Optimal Variational Approximations under Varying Orders of Rényi Divergence."
       }
     ]
   },
@@ -189,6 +190,10 @@
         {
           "course": "STA457: Time Series Analysis",
           "date": "Winter 2027"
+        },
+        {
+          "course": "STA238: Probability, Statistics and Data Analysis II",
+          "date": "Winter 2027"
         }
       ]
     }
@@ -212,6 +217,11 @@
       }
     ],
     "posters": [
+      {
+        "venue": "DSI Talent Showcase",
+        "date": "2027",
+        "description": "Will present <em>The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks.</em>"
+      },
       {
         "venue": "The Thirteenth Annual Canadian Statistics Student Conference",
         "date": "2025",
@@ -250,7 +260,7 @@
   ],
   "services": [
     {
-      "category": "Departmental Services",
+      "category": "DEPARTMENTAL SERVICES",
       "items": [
         {
           "title": "VP-Academic, Department of Statistical Sciences (University of Toronto)",
@@ -259,7 +269,7 @@
       ]
     },
     {
-      "category": "Conferences",
+      "category": "CONFERENCES",
       "items": [
         {
           "title": "Session Chair, Third Joint SIAM/CAIMS Annual Meetings",

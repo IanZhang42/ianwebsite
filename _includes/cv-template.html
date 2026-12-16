@@ -40,7 +40,7 @@
     {% if cv.publications.note %}<p class="cv-note">{{ cv.publications.note }}</p>{% endif %}
 
     {% if cv.publications.published.size > 0 %}
-    <h3>Published</h3>
+    <h3>PUBLISHED</h3>
     <ol class="cv-pub-list">
       {% for pub in cv.publications.published %}
       <li class="cv-pub">
@@ -51,7 +51,7 @@
     {% endif %}
 
     {% if cv.publications.underReview.size > 0 %}
-    <h3>Under Review</h3>
+    <h3>UNDER REVIEW</h3>
     <ol class="cv-pub-list">
       {% for pub in cv.publications.underReview %}
       <li class="cv-pub">
@@ -66,7 +66,7 @@
     {% endif %}
 
     {% if cv.publications.preprints.size > 0 %}
-    <h3>Preprints</h3>
+    <h3>PREPRINTS</h3>
     <ol class="cv-pub-list">
       {% for pub in cv.publications.preprints %}
       <li class="cv-pub">
@@ -82,7 +82,7 @@
     {% endif %}
 
     {% if cv.publications.inProgress.size > 0 %}
-    <h3>In Progress</h3>
+    <h3>IN PROGRESS</h3>
     <ol class="cv-pub-list">
       {% for pub in cv.publications.inProgress %}
       <li class="cv-pub">
@@ -147,7 +147,7 @@
     <h2>Presentations</h2>
 
     {% if cv.presentations.talks.size > 0 %}
-    <h3>Conference Talks</h3>
+    <h3>CONFERENCE TALKS</h3>
     <ul class="cv-list">
       {% for item in cv.presentations.talks %}
       <li class="cv-item">
@@ -162,7 +162,7 @@
     {% endif %}
 
     {% if cv.presentations.posters.size > 0 %}
-    <h3>Posters</h3>
+    <h3>POSTERS</h3>
     <ul class="cv-list">
       {% for item in cv.presentations.posters %}
       <li class="cv-item">
