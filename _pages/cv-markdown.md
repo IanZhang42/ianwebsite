@@ -6,12 +6,13 @@ author_profile: false
 classes: wide
 ---
 
-*Last updated: October 2026*
+{% assign cv = site.data.cv %}
+*Last updated: {{ cv.basics.lastUpdated }}*
 
 # Ian Zhang
 *Curriculum Vitae*
 
-My downloadable CV can be found <a href="{{ site.baseurl }}/CV/ian_CV.pdf" target="_blank" rel="noopener">here</a>.
+My downloadable CV can be found <a href="{{ cv.basics.pdf | relative_url }}" target="_blank" rel="noopener">here</a>.
 
 ## Contact Information
 
@@ -63,7 +64,7 @@ Hanlong Chen<sup>\*</sup>, **Ian Zhang**<sup>\*</sup>, . . . , Malcolm Binns (20
 **Ian Zhang**<sup>†</sup>, Finn Tran, Meredith Franklin (2026).<br>
    *Spatial Dependence Regularization for Improved Generalization in Climate Downscaling Models.*
 
-Gabriel Liu<sup>\*</sup>, **Ian Zhang**<sup>\*,†</sup>, . . ., Daniel Alessi (2026).<br>
+Gabriel Liu<sup>\*</sup>, **Ian Zhang**<sup>\*,†</sup>, . . ., Arbav Nambiar, . . ., Daniel Alessi (2026).<br>
    *LiBRE: Statistical Learning for Representative Brine Design and Lithium Enrichment Analysis.*
 
 ## Research Experience
@@ -79,21 +80,15 @@ Supervisor: Mike Kouritzin
 
 ## Teaching
 
-### Teaching Assistant
+{% for group in cv.teaching %}
+{% ifchanged %}### {{ group.role }}{% endifchanged %}
 
-#### 2025–2026 School Year
+{% if group.academicYear %}#### {{ group.academicYear }}{% endif %}
 
-- MAT137: Calculus with Proofs — *Fall 2025 & Winter 2026*
-- STA302: Methods of Data Analysis I — *Fall 2025*
-- STA437: Methods of Multivariate Data — *Winter 2026*
-- UofT Statistical Sciences Research Program (UTSSRP) — *Summer 2026*
-
-#### 2026–2027 School Year
-
-- MAT148: Calculus I with Proofs — *Fall 2026*
-- STA257: Probability and Statistics I — *Fall 2026*
-- MAT149: Calculus II with Proofs — *Winter 2027*
-- STA457: Time Series Analysis — *Winter 2027*
+{% for item in group.items -%}
+- {{ item.course }} — *{{ item.date }}*
+{% endfor %}
+{% endfor %}
 
 ## Presentations
 
@@ -134,10 +129,15 @@ Awarded to full-time Canadian students presenting a poster or giving a talk at t
 
 ## Services
 
-### Conferences
+{% for group in cv.services %}
+### {{ group.category }}
 
-**Session chair**, 2025 Third Joint SIAM/CAIMS Annual Meetings<br>
-Chaired the "Machine Learning and Stochastic Processes" session.
+{% for item in group.items %}
+**{{ item.title }}** — *{{ item.date }}*{% if item.description %}<br>
+{{ item.description }}{% endif %}
+
+{% endfor %}
+{% endfor %}
 
 ## Other
 

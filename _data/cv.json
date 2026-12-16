@@ -3,7 +3,7 @@
     "name": "Ian Zhang",
     "label": "PhD Student in Statistics, University of Toronto",
     "avatar": "/images/IMG_0061.jpeg",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "November 2026",
     "pdf": "/CV/ian_CV.pdf",
     "profiles": [
       {
@@ -106,7 +106,7 @@
         "title": "Spatial Dependence Regularization for Improved Generalization in Climate Downscaling Models."
       },
       {
-        "authors": "Gabriel Liu<sup>*</sup>, <strong>Ian Zhang</strong><sup>*,†</sup>, …, Daniel Alessi",
+        "authors": "Gabriel Liu<sup>*</sup>, <strong>Ian Zhang</strong><sup>*,†</sup>, …, Arbav Nambiar, …, Daniel Alessi",
         "date": "2026",
         "title": "LiBRE: Statistical Learning for Representative Brine Design and Lithium Enrichment Analysis."
       }
@@ -140,6 +140,16 @@
   ],
   "teaching": [
     {
+      "role": "Substitute Lecturer",
+      "items": [
+        {
+          "course": "STA257: Probability and Statistics I",
+          "date": "Fall 2026"
+        }
+      ]
+    },
+    {
+      "role": "Teaching Assistant",
       "academicYear": "2025–2026 School Year",
       "items": [
         {
@@ -161,6 +171,7 @@
       ]
     },
     {
+      "role": "Teaching Assistant",
       "academicYear": "2026–2027 School Year",
       "items": [
         {
@@ -239,8 +250,23 @@
   ],
   "services": [
     {
-      "title": "Session chair, 2025 Third Joint SIAM/CAIMS Annual Meetings",
-      "description": "Chaired the “Machine Learning and Stochastic Processes” session."
+      "category": "Departmental Services",
+      "items": [
+        {
+          "title": "VP-Academic, Department of Statistical Sciences (University of Toronto)",
+          "date": "2026–2027"
+        }
+      ]
+    },
+    {
+      "category": "Conferences",
+      "items": [
+        {
+          "title": "Session Chair, Third Joint SIAM/CAIMS Annual Meetings",
+          "date": "2025",
+          "description": "Chaired the “Machine Learning and Stochastic Processes” session."
+        }
+      ]
     }
   ],
   "other": [

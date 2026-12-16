@@ -124,9 +124,9 @@
   {% if cv.teaching.size > 0 %}
   <div class="cv-section">
     <h2>Teaching</h2>
-    <h3>Teaching Assistant</h3>
     {% for group in cv.teaching %}
-    <h4>{{ group.academicYear }}</h4>
+    {% ifchanged %}<h3>{{ group.role }}</h3>{% endifchanged %}
+    {% if group.academicYear %}<h4>{{ group.academicYear }}</h4>{% endif %}
     <ul class="cv-list">
       {% for item in group.items %}
       <li class="cv-item cv-item--compact">
@@ -218,14 +218,20 @@
   {% if cv.services.size > 0 %}
   <div class="cv-section">
     <h2>Services</h2>
+    {% for group in cv.services %}
+    <h3>{{ group.category }}</h3>
     <ul class="cv-list">
-      {% for item in cv.services %}
+      {% for item in group.items %}
       <li class="cv-item">
-        <div class="cv-item-title">{{ item.title }}</div>
+        <div class="cv-item-header">
+          <div class="cv-item-title">{{ item.title }}</div>
+          <div class="cv-item-date">{{ item.date }}</div>
+        </div>
         {% if item.description %}<div class="cv-item-detail">{{ item.description }}</div>{% endif %}
       </li>
       {% endfor %}
     </ul>
+    {% endfor %}
   </div>
   {% endif %}
 

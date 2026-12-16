@@ -186,6 +186,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - redesign
   - tmp
   - vendor
 keep_files:
