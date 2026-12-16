@@ -5,6 +5,10 @@ permalink: /teaching/
 author_profile: true
 ---
 
+## Substitute Lecturer
+
+- [STA257: Probability and Statistics I (Fall 2026)](/teaching/sta257fall2026)
+
 ## Teaching Assistantships
 
 ### 2025–2026 School Year
